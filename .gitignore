@@ -1,0 +1,39 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+client_secret.json
+
+# Python virtual environments
+venv/
+.venv/
+**/venv/
+**/.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Databases and local instance data
+*.db
+*.sqlite
+*.sqlite3
+instance/
+
+# Uploaded user files
+uploads/
+static/uploads/
+
+# Large dataset
+merged.csv
+
+# Model exceeding GitHub's 100 MB file limit
+model/yield_model.pkl
+
+# System and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
